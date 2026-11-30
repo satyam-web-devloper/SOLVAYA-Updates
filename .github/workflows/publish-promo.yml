@@ -1,0 +1,34 @@
+name: Publish SOLVAYA Hinglish Promo MP4
+on:
+  push:
+    branches:
+      - promo-video
+    paths:
+      - 'promo/video_generator.py'
+      - '.github/workflows/publish-promo.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout branch
+        uses: actions/checkout@v4
+        with:
+          ref: promo-video
+      - name: Install media dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq espeak ffmpeg fonts-lato
+          python3 -m pip install --break-system-packages pillow numpy
+      - name: Render 70-second Hinglish video
+        run: python3 promo/video_generator.py
+      - name: Commit standalone MP4 to promo-video branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add promo/SOLVAYA_Promo_Hinglish.mp4
+          git commit -m "Publish SOLVAYA promotional video MP4"
+          git push origin HEAD:promo-video

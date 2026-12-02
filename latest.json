@@ -1,6 +1,6 @@
 {
-  "tag_name": "v2.0.0-code2000",
-  "html_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/tag/v2.0.0-code2000",
+  "tag_name": "v2.1.0-code2100",
+  "html_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/tag/v2.1.0-code2100",
   "draft": false,
   "prerelease": false,
   "body": "Android app update\n\nSOLVAYA_NOTIFY_USERS=true",
@@ -8,12 +8,12 @@
     {
       "name": "SOLVAYA.apk",
       "size": 16977209,
-      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.0.0-code2000/SOLVAYA.apk"
+      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.1.0-code2100/SOLVAYA.apk"
     },
     {
       "name": "SOLVAYA.apk.sha256",
       "size": 78,
-      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.0.0-code2000/SOLVAYA.apk.sha256"
+      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.1.0-code2100/SOLVAYA.apk.sha256"
     }
   ]
 }

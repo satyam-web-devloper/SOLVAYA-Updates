@@ -1,19 +1,19 @@
 {
-  "tag_name": "v2.3.2-code2302",
-  "html_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/tag/v2.3.2-code2302",
+  "tag_name": "v2.3.3-code2303",
+  "html_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/tag/v2.3.3-code2303",
   "draft": false,
   "prerelease": false,
-  "body": "Enable private v2.3.2 signed staging gated on exact commit regression CI\n\nSOLVAYA_NOTIFY_USERS=true",
+  "body": "Android app update\n\nSOLVAYA_NOTIFY_USERS=true",
   "assets": [
     {
       "name": "SOLVAYA.apk",
       "size": 16796929,
-      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.3.2-code2302/SOLVAYA.apk"
+      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.3.3-code2303/SOLVAYA.apk"
     },
     {
       "name": "SOLVAYA.apk.sha256",
       "size": 78,
-      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.3.2-code2302/SOLVAYA.apk.sha256"
+      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.3.3-code2303/SOLVAYA.apk.sha256"
     }
   ]
 }

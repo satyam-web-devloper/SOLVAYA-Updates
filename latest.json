@@ -1,19 +1,19 @@
 {
-  "tag_name": "v2.3.0-code2300",
-  "html_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/tag/v2.3.0-code2300",
+  "tag_name": "v2.3.1-code2301",
+  "html_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/tag/v2.3.1-code2301",
   "draft": false,
   "prerelease": false,
-  "body": "Android app update\n\nSOLVAYA_NOTIFY_USERS=true",
+  "body": "Privately stage verified SOLVAYA 2.3.1 signed candidate from isolated repair branch\n\nSOLVAYA_NOTIFY_USERS=true",
   "assets": [
     {
       "name": "SOLVAYA.apk",
       "size": 16796929,
-      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.3.0-code2300/SOLVAYA.apk"
+      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.3.1-code2301/SOLVAYA.apk"
     },
     {
       "name": "SOLVAYA.apk.sha256",
       "size": 78,
-      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.3.0-code2300/SOLVAYA.apk.sha256"
+      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.3.1-code2301/SOLVAYA.apk.sha256"
     }
   ]
 }

@@ -1,19 +1,19 @@
 {
-  "tag_name": "v2.3.4-code2304",
-  "html_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/tag/v2.3.4-code2304",
+  "tag_name": "v2.3.5-code2305",
+  "html_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/tag/v2.3.5-code2305",
   "draft": false,
   "prerelease": false,
   "body": "Android app update\n\nSOLVAYA_NOTIFY_USERS=true",
   "assets": [
     {
       "name": "SOLVAYA.apk",
-      "size": 16796949,
-      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.3.4-code2304/SOLVAYA.apk"
+      "size": 16796953,
+      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.3.5-code2305/SOLVAYA.apk"
     },
     {
       "name": "SOLVAYA.apk.sha256",
       "size": 78,
-      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.3.4-code2304/SOLVAYA.apk.sha256"
+      "browser_download_url": "https://github.com/satyam-web-devloper/SOLVAYA-Updates/releases/download/v2.3.5-code2305/SOLVAYA.apk.sha256"
     }
   ]
 }
